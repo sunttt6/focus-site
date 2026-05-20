@@ -1,0 +1,9 @@
+title: Focus
+description: iOS focus app — block distractions with apps, schedules, and NFC tap-to-toggle.
+theme: jekyll-theme-cayman
+markdown: kramdown
+plugins:
+  - jekyll-default-layout
+  - jekyll-titles-from-headings
+
+permalink: /:basename
